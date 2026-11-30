@@ -7,3 +7,10 @@ python-jose[cryptography]
 python-dotenv
 bcrypt==3.2.2
 passlib[bcrypt]==1.7.4
+
+streamlit
+numpy==1.26.4
+pandas
+matplotlib==3.8.4
+seaborn
+scikit-learn
